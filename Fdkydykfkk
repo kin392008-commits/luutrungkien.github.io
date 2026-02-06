@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .container {
+            background: rgba(0,0,0,0.6);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            width: 320px;
+            box-shadow: 0 0 20px rgba(0,255,255,0.4);
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid cyan;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            margin: 10px 0 5px;
+        }
+
+        p {
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        a {
+            display: block;
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            background: cyan;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            background: #00ffaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img class="avatar" src="https://i.imgur.com/6VBx3io.png">
+
+        <h2>Lưu Trung Kiên</h2>
+        <p>Học sinh</p>
+
+        <h2>Nguyên Đắc Huy Hoàng</h2>
+        <p>Học sinh</p>
+
+        <a href="#">Facebook</a>
+        <a href="#">GitHub</a>
+        <a href="#">Instagram</a>
+    </div>
+</body>
+</html>
